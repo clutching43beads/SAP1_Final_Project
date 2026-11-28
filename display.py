@@ -140,7 +140,7 @@ def display_board_colorize(board, additional_space, opened_cells, adjecents, fla
     additional_space - if rows are greater than 9, it evaluates to True
     others - states of cells
 
-    Despite of monochrome it checks what each cell is (opened, mine, has_adj, flag) and sets proper color
+    Regardless of whether monochrome mode is enabled, the program checks the state of each cell (open, mine, has neighboring mines, flagged) and assigns the appropriate color.
     """
     numeric_count = 1
     row = 0
